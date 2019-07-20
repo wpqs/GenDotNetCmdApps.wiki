@@ -1,1 +1,0 @@
-KLineEd User Manual
